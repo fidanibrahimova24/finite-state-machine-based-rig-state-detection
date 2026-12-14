@@ -30,7 +30,7 @@ On Windows PowerShell, activate the environment with:
 
 ## Try the browser demo
 
-[Open the rig-state workbench on GitHub Pages](https://open-source-drilling-community.github.io/finite-state-machine-based-rig-state-detection/).
+[Open the rig-state workbench on GitHub Pages](https://fidanibrahimova24.github.io/finite-state-machine-based-rig-state-detection/).
 
 Choose **Try synthetic example** to test the browser version. The expected result is **900 classified samples**. Download the labeled CSV or open the dashboard to inspect the results. The runtime downloads on first use, and processing happens on your device.
 
